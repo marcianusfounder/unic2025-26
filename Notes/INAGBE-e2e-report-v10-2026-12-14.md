@@ -69,3 +69,5 @@ Os cinco testes da regra de bloqueio e onze testes adicionais com servidor HTTP 
 ## Estado final
 
 A renovação de 2026/2027 foi submetida e persistiu com estado **EM AVALIAÇÃO**; os quatro anexos estão confirmados. O processo ainda não está aprovado, a duração curricular permanece nula e o portal não apresentou uma referência ou recibo separado. Não houve email.
+
+Procedimento reproduzível: [Runbook do fluxo E2E que foi aceite](INAGBE-e2e-success-runbook.md), com os seletores observados, verificações de estado, regras para reconciliar falhas e cuidados para não duplicar a submissão.
