@@ -77,7 +77,7 @@ Casos cobertos: estado `CONCLUIDO); aprovado no último ano registado; aprovado 
 | G16 — Renovação 2026/2027 registada | FAIL | O histórico visível não mostra novo registo. |
 | G17 — Comprovativo obtido | FAIL | Não observado. |
 
-**Contagem:** 5 PASS · 6 BLOCKED · 4 NOT TESTED · 2 FAIL.
+**Contagem:** 6 PASS · 5 BLOCKED · 4 NOT TESTED · 2 FAIL.
 
 ## Pedido de regularização recomendado
 
